@@ -1,0 +1,47 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(145deg, #000814, #001d3d);
+  color: #e0e0e0;
+  text-align: center;
+  padding: 30px;
+  margin: 0;
+}
+
+header {
+  margin-bottom: 40px;
+}
+
+.logo {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #0077ff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00b4d8;
+}
+
+#status {
+  margin-top: 20px;
+}
+
+#downloadLink {
+  display: inline-block;
+  margin-top: 20px;
+  background: #00b4d8;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}

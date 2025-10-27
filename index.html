@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CleanVoice AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" alt="Logo" class="logo">
+    <h1>🎧 CleanVoice AI</h1>
+    <p>Remove music, keep only the voice.</p>
+  </header>
+
+  <main>
+    <input type="file" id="audioInput" accept="audio/*,video/*">
+    <button id="uploadBtn">Remove Music</button>
+
+    <div id="status"></div>
+
+    <a id="downloadLink" style="display:none;" download="voice_only.wav">Download Voice Only 🎤</a>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
